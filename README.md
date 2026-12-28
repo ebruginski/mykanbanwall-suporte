@@ -10,6 +10,10 @@ O [MyKanbanWall](https://apps.microsoft.com/detail/9N21Z6PVWDX6) é um quadro Ka
 
 É preciso ter uma conta gratuita no GitHub. Antes de abrir, veja se alguém [já falou do mesmo assunto](https://github.com/ebruginski/mykanbanwall-suporte/issues?q=is%3Aissue).
 
+## O que mudou no app
+
+Veja as mudanças de cada versão em [Novidades](NOVIDADES.md).
+
 ## Cuidado com seus dados
 
 Tudo o que você escreve aqui é público. Antes de enviar uma captura de tela, cubra os cartões que tenham informações pessoais ou de trabalho. Não anexe backups do app, porque eles contêm todos os seus cartões.
