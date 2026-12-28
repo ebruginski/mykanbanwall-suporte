@@ -1,0 +1,59 @@
+name: Reportar um bug
+description: Algo não funciona como deveria
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Tudo o que você escrever aqui é público. Não inclua dados pessoais nem backups do app.
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que deu errado e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir o problema
+      placeholder: |
+        1. Abri o app
+        2. Cliquei em...
+        3. Apareceu...
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do MyKanbanWall
+      description: Aparece na tela Sobre (ⓘ). Se o app não abre, escreva "não abre".
+      placeholder: "0.3.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: instalacao
+    attributes:
+      label: Como o app foi instalado?
+      options:
+        - Microsoft Store
+        - Arquivo .exe
+        - Não sei
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Versão do Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Não sei
+    validations:
+      required: true
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Mensagem de erro ou captura de tela
+      description: Cole o texto do erro ou arraste a imagem para cá. Cubra os cartões com informações pessoais.

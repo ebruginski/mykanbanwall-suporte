@@ -1,0 +1,17 @@
+name: Fazer uma pergunta
+description: Dúvida sobre como usar o app
+title: "[Dúvida] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Qual é a sua dúvida?
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do MyKanbanWall
+      description: Aparece na tela Sobre (ⓘ).
+      placeholder: "0.3.5"
